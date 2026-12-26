@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>%lld words</key>
+    <dict>
+        <key>NSStringLocalizedFormatKey</key>
+        <string>%#@words@</string>
+        <key>words</key>
+        <dict>
+            <key>NSStringFormatSpecTypeKey</key>
+            <string>NSStringPluralRuleType</string>
+            <key>NSStringFormatValueTypeKey</key>
+            <string>lld</string>
+            <key>zero</key>
+            <string>لا كلمات</string>
+            <key>one</key>
+            <string>كلمة واحدة</string>
+            <key>two</key>
+            <string>كلمتان</string>
+            <key>few</key>
+            <string>%lld كلمات</string>
+            <key>many</key>
+            <string>%lld كلمة</string>
+            <key>other</key>
+            <string>%lld كلمة</string>
+        </dict>
+    </dict>
+    <key>%lld apps</key>
+    <dict>
+        <key>NSStringLocalizedFormatKey</key>
+        <string>%#@apps@</string>
+        <key>apps</key>
+        <dict>
+            <key>NSStringFormatSpecTypeKey</key>
+            <string>NSStringPluralRuleType</string>
+            <key>NSStringFormatValueTypeKey</key>
+            <string>lld</string>
+            <key>zero</key>
+            <string>لا تطبيقات</string>
+            <key>one</key>
+            <string>تطبيق واحد</string>
+            <key>two</key>
+            <string>تطبيقان</string>
+            <key>few</key>
+            <string>%lld تطبيقات</string>
+            <key>many</key>
+            <string>%lld تطبيقًا</string>
+            <key>other</key>
+            <string>%lld تطبيق</string>
+        </dict>
+    </dict>
+</dict>
+</plist>

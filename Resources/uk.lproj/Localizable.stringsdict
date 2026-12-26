@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>%lld words</key>
+    <dict>
+        <key>NSStringLocalizedFormatKey</key>
+        <string>%#@words@</string>
+        <key>words</key>
+        <dict>
+            <key>NSStringFormatSpecTypeKey</key>
+            <string>NSStringPluralRuleType</string>
+            <key>NSStringFormatValueTypeKey</key>
+            <string>lld</string>
+            <key>one</key>
+            <string>%lld слово</string>
+            <key>few</key>
+            <string>%lld слова</string>
+            <key>many</key>
+            <string>%lld слів</string>
+            <key>other</key>
+            <string>%lld слова</string>
+        </dict>
+    </dict>
+    <key>%lld apps</key>
+    <dict>
+        <key>NSStringLocalizedFormatKey</key>
+        <string>%#@apps@</string>
+        <key>apps</key>
+        <dict>
+            <key>NSStringFormatSpecTypeKey</key>
+            <string>NSStringPluralRuleType</string>
+            <key>NSStringFormatValueTypeKey</key>
+            <string>lld</string>
+            <key>one</key>
+            <string>%lld програма</string>
+            <key>few</key>
+            <string>%lld програми</string>
+            <key>many</key>
+            <string>%lld програм</string>
+            <key>other</key>
+            <string>%lld програми</string>
+        </dict>
+    </dict>
+</dict>
+</plist>
