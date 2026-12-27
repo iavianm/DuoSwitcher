@@ -33,7 +33,7 @@ import Testing
         }
     }
 
-    @Test func picksLanguageByDictionaryWithThreeLayouts() throws {
+    @Test(.needsUkrainianAndBulgarian) func picksLanguageByDictionaryWithThreeLayouts() throws {
         let abc = try Layouts.named("ABC")
         let layouts = [abc, try Layouts.named("Russian"), try Layouts.named("Ukrainian-PC")]
         let russian = try #require(TextConverter.best(for: "ghbdtn", layouts: layouts, current: abc))

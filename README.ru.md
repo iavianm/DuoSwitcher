@@ -2,6 +2,8 @@
 
 # DuoSwitcher
 
+[![CI](https://github.com/iavianm/DuoSwitcher/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/iavianm/DuoSwitcher/actions/workflows/ci.yml)
+
 [English version](README.md)
 
 Программа для строки меню macOS, которая исправляет слова, набранные не в той раскладке: `ghbdtn` превращается в `привет`, а раскладка переключается сама.

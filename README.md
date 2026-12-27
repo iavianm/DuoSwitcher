@@ -2,6 +2,8 @@
 
 # DuoSwitcher
 
+[![CI](https://github.com/iavianm/DuoSwitcher/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/iavianm/DuoSwitcher/actions/workflows/ci.yml)
+
 [Русская версия](README.ru.md)
 
 A macOS menu bar app that fixes words typed in the wrong keyboard layout: `ghbdtn` becomes `привет`, and the layout switches for you.

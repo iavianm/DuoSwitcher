@@ -6,7 +6,7 @@ import Testing
 @Suite struct WordCheckerTests {
     @Test(arguments: [
         ("привет", "ru"), ("Привет", "ru"), ("привет,", "ru"), ("«привет»", "ru"), ("кто-то", "ru"),
-        ("hello", "en"), ("don't", "en"), ("привіт", "uk"), ("здравей", "bg"),
+        ("hello", "en"), ("don't", "en"),
         ("ПРИВЕТ", "ru"), ("МОСКВА", "ru"), ("КТО-ТО", "ru"), ("NASA", "en"),
     ])
     func acceptsWords(word: String, language: String) {
@@ -22,9 +22,15 @@ import Testing
         #expect(!WordChecker.isRealWord(word, language: language))
     }
 
-    @Test(arguments: ["en", "ru", "uk", "bg", "de", "fr", "es", "tr"])
+    @Test(arguments: ["en", "ru", "de", "fr", "es", "tr"])
     func findsWorkingDictionary(language: String) {
         #expect(WordChecker.hasDictionary(language))
+    }
+
+    @Test(.needsUkrainianAndBulgarian, arguments: [("привіт", "uk"), ("здравей", "bg")])
+    func supportsUkrainianAndBulgarian(word: String, language: String) {
+        #expect(WordChecker.hasDictionary(language))
+        #expect(WordChecker.isRealWord(word, language: language))
     }
 
     @Test(arguments: [
